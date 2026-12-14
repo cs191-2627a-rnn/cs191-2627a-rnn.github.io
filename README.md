@@ -2,6 +2,9 @@
 Welcome! This is the temporary group blog for **RNN**,
 a CS 191 group under Prof. Ligaya Leah Figueroa, PhD.
 
+# Course Agreement
+Hello, once we've finalized the course agreement with the client, then it will be viewable through this link.
+
 # Software Test Report
 On November 25, 2026, we tested the prototype software of the
 [Spider-Iskolars](https://joshdotpatinof.github.io/spider-iskolars-blog/) group,
